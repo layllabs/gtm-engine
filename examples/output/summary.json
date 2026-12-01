@@ -1,23 +1,23 @@
 {
-  "as_of": "2026-11-27",
+  "as_of": "2026-12-01",
   "raw_signals": 28,
   "accounts_after_dedupe": 23,
   "tiers": {
     "A": 3,
-    "B": 13,
-    "C": 3,
+    "B": 12,
+    "C": 4,
     "DQ": 4
   },
   "actions": {
     "sequence_and_call": 2,
     "visit_and_sequence": 1,
-    "sequence": 11,
+    "sequence": 10,
     "call_first": 2,
+    "nurture": 2,
     "suppress": 2,
-    "nurture": 1,
     "disqualify": 4
   },
-  "drafts": 52,
+  "drafts": 48,
   "drafts_failing_lint": 0,
   "replies": {
     "interested": 1,
@@ -42,10 +42,10 @@
   "final_states": {
     "meeting": 1,
     "paused": 1,
-    "nurture": 3,
+    "nurture": 4,
     "engaged": 2,
     "rerouted": 1,
-    "sequenced": 5,
+    "sequenced": 4,
     "closed_no": 1,
     "suppressed": 3,
     "task_pending": 2,
