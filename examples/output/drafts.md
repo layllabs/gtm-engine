@@ -158,6 +158,35 @@ Every email below passed the lint gate. Call steps are scripts for the rep.
 >
 > Joaquin
 
+## Bright Spin Dry Cleaners (San Luis Obispo)
+`local-merchant-v2` variant A, opener from signal `ownership_change`
+
+**Day 0 email.** Subject: `Bright Spin Dry Cleaners card fees`
+
+> Hi Helen,
+>
+> Heard Bright Spin Dry Cleaners recently changed hands. New owners usually inherit the old processing contract without looking at it.
+>
+> Most owners I talk to are paying a markup they never agreed to, buried in the statement. If you send me one recent statement, I'll show you line by line what you're paying and what it should be. No pitch until you've seen the math.
+>
+> Worth a look?
+>
+> Joaquin
+
+**Day 3 email.** Subject: `one photo is enough`
+
+> Helen, the fastest version: snap a photo of page one of your statement and reply here. I'll send back your effective rate and where the extra is coming from.
+>
+> Joaquin
+
+**Day 7 call.** Call script: reference the email, ask who handles the processing statement, offer the free statement review. Voicemail: name, one line on the review, callback number.
+
+**Day 12 email.** Subject: `closing the loop`
+
+> Helen, I'll stop here. If fees ever come up, reply with a statement and I'll run the numbers. Good luck with Bright Spin Dry Cleaners.
+>
+> Joaquin
+
 ## Corner Bean Coffee (Pasadena)
 `local-merchant-v2` variant B, opener from signal `review_spike`
 
@@ -214,32 +243,26 @@ Every email below passed the lint gate. Call steps are scripts for the rep.
 >
 > Joaquin
 
-## Bright Spin Dry Cleaners (San Luis Obispo)
-`local-merchant-v2` variant A, opener from signal `ownership_change`
+## Ledger & Co Bookkeeping (San Luis Obispo)
+`referral-partner-v1` variant A, opener from signal `listing_only`
 
-**Day 0 email.** Subject: `Bright Spin Dry Cleaners card fees`
+**Day 0 email.** Subject: `your customers' card fees`
 
-> Hi Helen,
+> Hi Carla,
 >
-> Heard Bright Spin Dry Cleaners recently changed hands. New owners usually inherit the old processing contract without looking at it.
+> You work with a lot of small business owners around San Luis Obispo.
 >
-> Most owners I talk to are paying a markup they never agreed to, buried in the statement. If you send me one recent statement, I'll show you line by line what you're paying and what it should be. No pitch until you've seen the math.
+> A lot of those owners are overpaying on card processing and don't know it. I do free statement reviews. When one of your customers switches, you get a share of the revenue for as long as they stay. You don't sell anything, you just make the intro.
 >
-> Worth a look?
->
-> Joaquin
-
-**Day 3 email.** Subject: `one photo is enough`
-
-> Helen, the fastest version: snap a photo of page one of your statement and reply here. I'll send back your effective rate and where the extra is coming from.
+> Open to a 15 minute call to see if it fits?
 >
 > Joaquin
 
-**Day 7 call.** Call script: reference the email, ask who handles the processing statement, offer the free statement review. Voicemail: name, one line on the review, callback number.
+**Day 4 call.** Call script: ask how many merchant customers they serve monthly and whether anyone asks them about payments. Offer a one page referral card they can hand out.
 
-**Day 12 email.** Subject: `closing the loop`
+**Day 9 email.** Subject: `the one pager`
 
-> Helen, I'll stop here. If fees ever come up, reply with a statement and I'll run the numbers. Good luck with Bright Spin Dry Cleaners.
+> Carla, one more thought. Partners usually start by sending me the one customer who complains about fees the most. If the review saves them money, you look good and you get paid. Want me to send over the one pager?
 >
 > Joaquin
 
@@ -267,29 +290,6 @@ Every email below passed the lint gate. Call steps are scripts for the rep.
 **Day 12 email.** Subject: `closing the loop`
 
 > Luis, I'll stop here. If fees ever come up, reply with a statement and I'll run the numbers. Good luck with Tacos El Guero Truck.
->
-> Joaquin
-
-## Ledger & Co Bookkeeping (San Luis Obispo)
-`referral-partner-v1` variant A, opener from signal `listing_only`
-
-**Day 0 email.** Subject: `your customers' card fees`
-
-> Hi Carla,
->
-> You work with a lot of small business owners around San Luis Obispo.
->
-> A lot of those owners are overpaying on card processing and don't know it. I do free statement reviews. When one of your customers switches, you get a share of the revenue for as long as they stay. You don't sell anything, you just make the intro.
->
-> Open to a 15 minute call to see if it fits?
->
-> Joaquin
-
-**Day 4 call.** Call script: ask how many merchant customers they serve monthly and whether anyone asks them about payments. Offer a one page referral card they can hand out.
-
-**Day 9 email.** Subject: `the one pager`
-
-> Carla, one more thought. Partners usually start by sending me the one customer who complains about fees the most. If the review saves them money, you look good and you get paid. Want me to send over the one pager?
 >
 > Joaquin
 

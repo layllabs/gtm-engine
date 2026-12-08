@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-08",
   "raw_signals": 28,
   "accounts_after_dedupe": 23,
   "tiers": {
@@ -46,8 +46,8 @@
     "engaged": 2,
     "rerouted": 1,
     "sequenced": 4,
-    "closed_no": 1,
     "suppressed": 3,
+    "closed_no": 1,
     "task_pending": 2,
     "disqualified": 4
   },
