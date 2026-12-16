@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "raw_signals": 28,
   "accounts_after_dedupe": 23,
   "tiers": {
@@ -43,8 +43,8 @@
     "meeting": 1,
     "paused": 1,
     "nurture": 4,
-    "engaged": 2,
     "rerouted": 1,
+    "engaged": 2,
     "sequenced": 4,
     "suppressed": 3,
     "closed_no": 1,
