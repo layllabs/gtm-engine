@@ -187,6 +187,33 @@ Every email below passed the lint gate. Call steps are scripts for the rep.
 >
 > Joaquin
 
+## Corner Bean Coffee (Pasadena)
+`local-merchant-v2` variant B, opener from signal `review_spike`
+
+**Day 0 email.** Subject: `quick question, Sam`
+
+> Hi Sam,
+>
+> Corner Bean Coffee picked up a lot of new reviews lately. More volume means fees matter more every month.
+>
+> Do you know your effective rate, all fees in, divided by what you processed last month? Most owners guess low by about a point. I can work it out from one statement and send it back the same day.
+>
+> Joaquin
+
+**Day 3 email.** Subject: `one photo is enough`
+
+> Sam, the fastest version: snap a photo of page one of your statement and reply here. I'll send back your effective rate and where the extra is coming from.
+>
+> Joaquin
+
+**Day 7 call.** Call script: reference the email, ask who handles the processing statement, offer the free statement review. Voicemail: name, one line on the review, callback number.
+
+**Day 12 email.** Subject: `closing the loop`
+
+> Sam, I'll stop here. If fees ever come up, reply with a statement and I'll run the numbers. Good luck with Corner Bean Coffee.
+>
+> Joaquin
+
 ## Lucky Wok Express (Morro Bay)
 `local-merchant-v2` variant A, opener from signal `review_spike`
 
@@ -213,33 +240,6 @@ Every email below passed the lint gate. Call steps are scripts for the rep.
 **Day 12 email.** Subject: `closing the loop`
 
 > Kevin, I'll stop here. If fees ever come up, reply with a statement and I'll run the numbers. Good luck with Lucky Wok Express.
->
-> Joaquin
-
-## Corner Bean Coffee (Pasadena)
-`local-merchant-v2` variant B, opener from signal `review_spike`
-
-**Day 0 email.** Subject: `quick question, Sam`
-
-> Hi Sam,
->
-> Corner Bean Coffee picked up a lot of new reviews lately. More volume means fees matter more every month.
->
-> Do you know your effective rate, all fees in, divided by what you processed last month? Most owners guess low by about a point. I can work it out from one statement and send it back the same day.
->
-> Joaquin
-
-**Day 3 email.** Subject: `one photo is enough`
-
-> Sam, the fastest version: snap a photo of page one of your statement and reply here. I'll send back your effective rate and where the extra is coming from.
->
-> Joaquin
-
-**Day 7 call.** Call script: reference the email, ask who handles the processing statement, offer the free statement review. Voicemail: name, one line on the review, callback number.
-
-**Day 12 email.** Subject: `closing the loop`
-
-> Sam, I'll stop here. If fees ever come up, reply with a statement and I'll run the numbers. Good luck with Corner Bean Coffee.
 >
 > Joaquin
 
